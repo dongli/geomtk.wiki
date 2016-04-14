@@ -10,3 +10,9 @@ domain.vertCoord().init(A, B); // The size of A and B should be consistent with 
 
 mesh.init(10, 10, 10);
 ```
+The topographic elevation can be created as:
+```c++
+CartesianField<double> topo;
+
+topo.create("topo", "m", "topographic elevation", mesh, CENTER, 2); // It is two dimensional.
+```
