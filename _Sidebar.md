@@ -1,1 +1,1 @@
-[[Discussion|Discussion-on-vertical-coordinate-implementation]]
+[[Discussions|Discussions]]
